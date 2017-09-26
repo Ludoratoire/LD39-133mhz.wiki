@@ -14,6 +14,6 @@ Taille des différents obstacles :
 
 ### Tests d’acceptances :
 
-Saut au dessus d'un obstacle moyen à gravité 100 : OK
-Saut au dessus d'un zompile à gravité 100 : OK
-Echec du saut au dessus d'un obstacle haut à gravité 100 : OK
+* Saut au dessus d'un obstacle moyen à gravité 100 : OK
+* Saut au dessus d'un zompile à gravité 100 : OK
+* Echec du saut au dessus d'un obstacle haut à gravité 100 : OK
