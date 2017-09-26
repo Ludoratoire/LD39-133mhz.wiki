@@ -12,8 +12,16 @@ Taille des différents obstacles :
 * obstacle moyen : 16px
 * obstacle zompile : 16px
 
-### Tests d’acceptances :
-
+### Tests d’acceptances : 
 * Saut au dessus d'un obstacle moyen à gravité 100 : OK
 * Saut au dessus d'un zompile à gravité 100 : OK
 * Echec du saut au dessus d'un obstacle haut à gravité 100 : OK
+
+### Tests of Fun :
+Barbara : 👍 
+Antoine : 👍 
+Lucas : 👍 
+Joris : 👎 
+Aurélien : 👎 
+Total : 3/5
+
