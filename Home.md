@@ -8,6 +8,6 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 * [Trello](https://trello.com/b/42FWCKHO/133mhz)
 * Template d'une User Story
 
-## Les epic stories :
-* Char Controler
+## Les Modules :
+* [Char Controls](https://github.com/Ludoratoire/LD39-133mhz/wiki/Char-Controls)
 * Level editor
