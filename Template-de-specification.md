@@ -18,10 +18,10 @@ Taille des différents obstacles :
 * Echec du saut au dessus d'un obstacle haut à gravité 100 : OK
 
 ### Tests of Fun :
-Barbara : 👍 
-Antoine : 👍 
-Lucas : 👍 
-Joris : 👎 
-Aurélien : 👎 
-Total : 3/5
+* Barbara : 👍 
+* Antoine : 👍 
+* Lucas : 👍 
+* Joris : 👎 
+* Aurélien : 👎 
+* Total : 3/5
 
