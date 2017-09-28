@@ -5,3 +5,4 @@
     * [Les Modules](https://github.com/Ludoratoire/LD39-133mhz/wiki#les-modules-)
         * [Char Controls](https://github.com/Ludoratoire/LD39-133mhz/wiki/Char-Controls)
         * [Level editor](https://github.com/Ludoratoire/LD39-133mhz/wiki/Level-editor)
+        * [Console](https://github.com/Ludoratoire/LD39-133mhz/wiki/Console)
