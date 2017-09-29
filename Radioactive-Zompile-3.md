@@ -38,7 +38,7 @@ Chaque niveau est un ensemble de pièces ayant des propriétés différentes
 * Mur : élément de base permettant de bloquer la progression horizontale du joueur
 * Plateforme : élément similaire au sol mais pouvant se trouver en l'air. Le joueur peut se trouver en dessous de la plateforme et passer au travers
     * Plateforme mobile : une plateforme ayant un pattern de déplacement
-    * Plateforme temporaire : une plateforme qui s'effondre ou disparaît après un certain temps (**@TODO peut-être à scindé en fonction de la condition de disparition**)
+    * Plateforme temporaire : une plateforme qui s'effondre ou disparaît après un certain temps (**@TODO peut-être à scinder en fonction de la condition de disparition**)
 * Zone de danger : une zone qui inflige des dégâts au joueur s'il entre en contact avec.
     * Zone de danger mobile : une zone de danger ayant un pattern de déplacement.
 * Projecteur : un élément qui lance un projectile (potentiellement dangereux, mais peut lancer des plateformes aussi)
