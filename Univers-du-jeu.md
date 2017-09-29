@@ -14,3 +14,16 @@ Le jeu nous place dans la peau d'un joueur qui souhaite faire une partie d'un de
 @TODO à compléter / modifier
 
 # Les "mondes"
+Par la nature du concept de notre jeu, il n'y a pas qu'un seul univers mais plusieurs : celui du joueur qui essaie tant bien que mal de faire tourner ses jeux et ceux de chacun des jeux.
+
+## Monde du joueur
+@TODO à compléter / modifier
+
+## Monde du jeu de plateformes
+@TODO à compléter / modifier
+
+## Monde du jeu 2
+@TODO à compléter / modifier
+
+## Monde du jeu 3
+@TODO à compléter / modifier
