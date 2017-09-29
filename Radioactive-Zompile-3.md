@@ -1,7 +1,11 @@
 # Sommaire
 * [Résumé](#résumé)
 * [Univers du jeu simulé](#univers-du-jeu-simulé)
+    * [Personnage principal](#personnage-principal)
+    * [Lieux](#lieux)
 * [Mécaniques](#mécaniques)
+    * [Contrôles du personnage principal](#contrôles-du-personnage-principal)
+    * [Les niveaux](#les-niveaux)
 * [Interactions avec la console](#interactions-avec-la-console)
 
 # Résumé
