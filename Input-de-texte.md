@@ -24,5 +24,5 @@ un affichage de la commande entrée et de son résultat
 * Joris : 
 * Lucas : 
 * Steph : 
-* Total : 0/8
+* **Total : 0/8**
 
