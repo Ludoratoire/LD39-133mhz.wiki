@@ -47,12 +47,12 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 # Mécaniques
 
 ## Batterie
-Le personnage est dans une combinaison alimentée par une batterie.
-Sa batterie diminue lentement au cours du temps.
-Chaque fois qu'il subit des dégâts la batterie diminue.
-Certains mouvements du personnage consomme de la batterie.
-Battre un ennemi redonne de la batterie.
-Si la batterie tombe à plat, le joueur meurt.
+* Le personnage est dans une combinaison alimentée par une batterie.
+* Sa batterie diminue lentement au cours du temps.
+* Chaque fois qu'il subit des dégâts la batterie diminue.
+* Certains mouvements du personnage consomme de la batterie.
+* Battre un ennemi redonne de la batterie.
+* Si la batterie tombe à plat, le joueur meurt.
 
 ## Contrôles du personnage principal
 ### Déplacements
