@@ -10,7 +10,7 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 * [Retours sur le Wiki](https://github.com/Ludoratoire/LD39-133mhz/wiki/Retours-sur-le-Wiki)
 
 ## Le Concept :
-* Univers du jeu
+* [[Univers du jeu|Univers-du-jeu]]
 * Mécaniques
 
 ## Les Modules :
