@@ -19,8 +19,11 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 
 ## Lieux
 ### Le bunker
+**@TODO Lore à écrire**
 ### L'extérieur
+**@TODO Lore à écrire**
 ### La ville cyberpunk
+**@TODO Lore à écrire**
 
 ## Ennemis et pièges
 ### Les Zompiles
