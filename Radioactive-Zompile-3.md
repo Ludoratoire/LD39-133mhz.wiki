@@ -84,6 +84,4 @@ Chaque niveau est un ensemble de pièces ayant des propriétés différentes
 * Début : marqueur de la position de départ du joueur
 * Fin : marqueur de fin de niveau
 
-**@TODO : Liste non exhaustive, à compléter**
-
 # Interactions avec la console
