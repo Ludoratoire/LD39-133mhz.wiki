@@ -12,6 +12,10 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 ## Le Concept :
 * [[Univers du jeu|Univers-du-jeu]]
 * Mécaniques
+* Les jeux simulés
+    * [[Jeu de plateformes|jeu-de-plateformes]]
+    * [[Jeu 2|jeu-2]]
+    * [[Jeu 3|jeu-3]]
 
 ## Les Modules :
 * [Char Controls](https://github.com/Ludoratoire/LD39-133mhz/wiki/Char-Controls)
