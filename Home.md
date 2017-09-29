@@ -13,7 +13,7 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 * [[Univers du jeu|Univers-du-jeu]]
 * [[Mécaniques|mécaniques]]
 * Les jeux simulés
-    * [[Jeu de plateformes|jeu-de-plateformes]]
+    * [[Radioactive Zompile 3|radioactive-zompile-3]]
     * [[Jeu 2|jeu-2]]
     * [[Jeu 3|jeu-3]]
 
