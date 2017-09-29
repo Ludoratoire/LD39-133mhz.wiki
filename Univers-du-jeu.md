@@ -1,5 +1,5 @@
 # Sommaire
-* [Résumé](#resume)
+* [Résumé](#résumé)
 * [Les "mondes"](#les-mondes)
 
 # Résumé
