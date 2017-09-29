@@ -16,5 +16,5 @@ Par la nature du concept de notre jeu, il n'y a pas qu'un seul univers mais plus
 
 ## Mondes des jeux simulés
 * [[Monde du jeu de plateformes|Jeu-de-plateformes#univers-du-jeu-simulé]]
-* Monde du jeu 2
-* Monde du jeu 3
+* [[Monde du jeu 2|Jeu-2#univers-du-jeu-simulé]]
+* [[Monde du jeu 3|Jeu-3#univers-du-jeu-simulé]]
