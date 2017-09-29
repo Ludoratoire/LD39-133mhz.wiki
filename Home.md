@@ -7,6 +7,7 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 ## Les liens importants : 
 * [Trello](https://trello.com/b/42FWCKHO/133mhz)
 * [Template spécification](https://github.com/Ludoratoire/LD39-133mhz/wiki/Template-de-specification)
+* [Retours sur le Wiki](https://github.com/Ludoratoire/LD39-133mhz/wiki/Retours-sur-le-Wiki)
 
 ## Les Modules :
 * [Char Controls](https://github.com/Ludoratoire/LD39-133mhz/wiki/Char-Controls)
