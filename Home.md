@@ -9,6 +9,10 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 * [Template spécification](https://github.com/Ludoratoire/LD39-133mhz/wiki/Template-de-specification)
 * [Retours sur le Wiki](https://github.com/Ludoratoire/LD39-133mhz/wiki/Retours-sur-le-Wiki)
 
+## Le Concept :
+* Univers du jeu
+* Mécaniques
+
 ## Les Modules :
 * [Char Controls](https://github.com/Ludoratoire/LD39-133mhz/wiki/Char-Controls)
 * [Level Editor](https://github.com/Ludoratoire/LD39-133mhz/wiki/Level-editor)
