@@ -14,6 +14,6 @@
 Quel que soit le jeux simulés en cours d'exécution, des mécaniques de jeu propres à l'univers du personnage joueur lui-même sont appliquées.
 
 # Mécaniques des jeux simulés
-* [[Mécaniques du jeu de plateformes|Jeu-de-plateformes#mécaniques]]
+* [[Mécaniques du jeu de plateformes|radioactive-zompile-3#mécaniques]]
 * [[Mécaniques du jeu 2|Jeu-2#mécaniques]]
 * [[Mécaniques du jeu 3|Jeu-3#mécaniques]]
