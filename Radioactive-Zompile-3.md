@@ -40,6 +40,7 @@ Comme tout plateformer qui se respecte notre personnage est capable de se dépla
 Chaque niveau est un ensemble de pièces ayant des propriétés différentes
 * Sol : élément de base permettant de soutenir le personnage pour ne pas qu'il tombe. Le joueur ne peut pas se retrouver en dessous de cet élément.
 * Mur : élément de base permettant de bloquer la progression horizontale du joueur
+* Porte : mur qui peut s'ouvrir sous certaines conditions
 * Plateforme : élément similaire au sol mais pouvant se trouver en l'air. Les plateformes ont les propriétés suivantes :
     * une plateforme peut être traversé depuis le bas, depuis le haut, les deux ou pas du tout
     * une plateforme peut avoir un pattern de déplacement ou pas
