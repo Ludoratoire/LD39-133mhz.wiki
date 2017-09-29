@@ -1,7 +1,7 @@
 # Sommaire
-* [Résumé](#resume)
-* [Univers du jeu simulé](#univers-du-jeu-simule)
-* [Mécaniques](#mecaniques)
+* [Résumé](#résumé)
+* [Univers du jeu simulé](#univers-du-jeu-simulé)
+* [Mécaniques](#mécaniques)
 * [Interactions avec la console](#interactions-avec-la-console)
 
 # Résumé
