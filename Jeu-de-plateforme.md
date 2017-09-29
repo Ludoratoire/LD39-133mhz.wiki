@@ -1,13 +1,13 @@
-#Sommaire
+# Sommaire
 * [Résumé](#resume)
 * [Univers du jeu simulé](#univers-du-jeu-simule)
 * [Mécaniques](#mecaniques)
 * [Interactions avec la console](#interactions-avec-la-console)
 
-#Résumé
+# Résumé
 
-#Univers du jeu simulé
+# Univers du jeu simulé
 
-#Mécaniques
+# Mécaniques
 
-#Interactions avec la console
+# Interactions avec la console
