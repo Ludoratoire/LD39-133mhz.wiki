@@ -2,8 +2,6 @@
 
 Nous allons utiliser ce wiki comme base documentaire pour le projet.
 
-Chaque brique logicielle destinée à être embarquée dans un sprint et à être développée doit avoir une page sur ce wiki avec sa user story correspondante, qui décrira son but et son fonctionnement.
-
 ## Les liens importants : 
 * [Trello](https://trello.com/b/42FWCKHO/133mhz)
 * [Template spécification](https://github.com/Ludoratoire/LD39-133mhz/wiki/Template-de-specification)
@@ -18,6 +16,8 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
     * [[Jeu 3|jeu-3]]
 
 ## Les Modules :
+Chaque brique logicielle destinée à être embarquée dans un sprint et à être développée doit avoir une page sur ce wiki avec sa user story correspondante, qui décrira son but et son fonctionnement.
+
 * [Char Controls](https://github.com/Ludoratoire/LD39-133mhz/wiki/Char-Controls)
 * [Level Editor](https://github.com/Ludoratoire/LD39-133mhz/wiki/Level-editor)
 * [Console](https://github.com/Ludoratoire/LD39-133mhz/wiki/Console)
