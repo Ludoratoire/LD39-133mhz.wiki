@@ -20,10 +20,26 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 ## Lieux
 ### Le bunker
 ### L'extérieur
-### La ville
+### La ville cyberpunk
 
 ## Ennemis et pièges
 ### Les Zompiles
+**@TODO Ennemis rencontrés dans le bunker et à l'extérieur. Lore à écrire**
+* Zompile : ennemi tuable en lui sautant dessus. Il se déplace selon un chemin de patrouille et attaque le joueur dès qu'il l’aperçoit. Le contact avec un Zompile fait perdre 5% de la jauge de batterie.
+* Zompile casqué : Zompile qui ne peut être tué en lui sautant dessus.
+
+### Les Pilleurs
+**@TODO Ennemis rencontrés dans la ville et à l'extérieur. Lore à écrire**
+* Pilleur : ennemi qui attaque à distance ou au corps à corps. Même comportement que le Zompile.
+* Pilleur en armure : équivalent du Zompile casqué
+
+### Les pièges
+* Trou : Zone de danger qui tue instantanément. Le personnage tombe dedans et meurt.
+* Piège type lance-flamme : piège qui génère une zone de danger par intermittence
+* Piège type lave : une zone de danger au sol
+* Piège type pique : une zone de danger au sol par alternance
+* Piège écraseur : une porte qui se ferme par alternance, tuant le joueur sur le coup
+* Piège flottant : une zone de danger avec pattern de déplacement
 
 # Mécaniques
 
