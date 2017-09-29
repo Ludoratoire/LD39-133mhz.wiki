@@ -4,7 +4,7 @@ Cette page regroupe les informations sur la console permettant d'entrer des comm
 
 ### User Stories
 * Structure de la console :
-   * Input de texte
+   * [Imput de texte](https://github.com/Ludoratoire/LD39-133mhz/wiki/Input-de-texte)
    * Auto complétion
    * Alias
 * Commandes :
