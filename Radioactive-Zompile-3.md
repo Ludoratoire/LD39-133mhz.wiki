@@ -4,6 +4,7 @@
     * [Personnage principal](#personnage-principal)
     * [Lieux](#lieux)
 * [Mécaniques](#mécaniques)
+    * [Batterie](#batterie)
     * [Contrôles du personnage principal](#contrôles-du-personnage-principal)
     * [Les niveaux](#les-niveaux)
 * [Interactions avec la console](#interactions-avec-la-console)
