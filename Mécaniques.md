@@ -11,7 +11,7 @@
 @TODO à compléter / modifier
 
 # Mécaniques globales
-Par la nature du concept de notre jeu, il n'y a pas qu'un seul univers mais plusieurs : celui du joueur qui essaie tant bien que mal de faire tourner ses jeux et ceux de chacun des jeux.
+Quel que soit le jeux simulés en cours d'exécution, des mécaniques de jeu propres à l'univers du personnage joueur lui-même sont appliquées.
 
 # Mécaniques des jeux simulés
 * [[Mécaniques du jeu de plateformes|Jeu-de-plateformes#mécaniques]]
