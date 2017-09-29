@@ -11,7 +11,7 @@ Chaque brique logicielle destinée à être embarquée dans un sprint et à êtr
 
 ## Le Concept :
 * [[Univers du jeu|Univers-du-jeu]]
-* Mécaniques
+* [[Mécaniques|mécaniques]]
 * Les jeux simulés
     * [[Jeu de plateformes|jeu-de-plateformes]]
     * [[Jeu 2|jeu-2]]
