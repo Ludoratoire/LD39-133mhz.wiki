@@ -51,8 +51,12 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 Comme tout plateformer qui se respecte notre personnage est capable de se déplacer horizontalement et de sauter, afin d'atteindre les différentes zones du niveau.
 * Déplacement horizontal : 20 pixels / s, pas d'accélération (0 ou max speed)
 * Saut : 40 pixels de haut, contrôle aérien, saut en cloche ?
-### Attaque
-**@TODO à compléter**
+* Double saut : 40 pixels de haut, contrôle aérien, saut en cloche, consomme de la batterie
+* Bottes magnétiques : possibilité de coller au mur (pas au plafond) et de déplacer dessus / de sauter, consomme de la batterie
+
+### Attaques
+* Attaque par saut : si le personnage saute sur certains ennemis il peut les tuer ainsi.
+* Attaque par l'environnement : le personnage peut utiliser certains éléments du niveau contre ses ennemis.
 
 ## Les niveaux
 ### Catégories d'élément de niveau
