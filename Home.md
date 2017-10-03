@@ -4,6 +4,7 @@ Nous allons utiliser ce wiki comme base documentaire pour le projet.
 
 ## Les liens importants : 
 * [Trello](https://trello.com/b/42FWCKHO/133mhz)
+* [[Conventions|conventions]]
 * [Template spécification](https://github.com/Ludoratoire/LD39-133mhz/wiki/Template-de-specification)
 * [Retours sur le Wiki](https://github.com/Ludoratoire/LD39-133mhz/wiki/Retours-sur-le-Wiki)
 
