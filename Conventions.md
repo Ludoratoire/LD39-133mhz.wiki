@@ -1,6 +1,9 @@
 # Conventions de nommage
 1. Tous les noms (dans le code, dans les noms des fichiers, ...) doivent être en anglais
 2. Un nom doit toujours faire référence à la même entité et chaque entité devrait n'avoir qu'un seul nom quelque soit le contexte (code ou ressource)
+3. Les fichiers et dossiers du projet ont des noms en minuscules
+4. Si le nom est composé de plusieurs mots, ceux-ci doivent être séparés pars des `_` (ex : `mon_nom_de_fichier.txt`)
+5. Dans la mesure du possible, si les éléments du nom caractérise l'entité référencée, ceux-ci doivent aller du plus générique au plus précis (ex : `personnage_ennemi_niveau1_piece1.png` )
 
 # Conventions de codage
 1. Tous les commentaires sont en anglais
