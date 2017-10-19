@@ -17,6 +17,7 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 
 ## Personnage principal
 **@TODO : va falloir lui trouver une histoire.**
+Trouver une raison pour laquelle il est le seul survivant... il était retenu prisonnier dans une cellule très spéciale et ironie du sort il est le seul rescapé et il va tenter de sauver le monde ?
 
 ## Lieux
 ### Le bunker
@@ -31,11 +32,14 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 **@TODO Ennemis rencontrés dans le bunker et à l'extérieur. Lore à écrire**
 * Zompile : ennemi tuable en lui sautant dessus. Il se déplace selon un chemin de patrouille et attaque le joueur dès qu'il l’aperçoit. Le contact avec un Zompile fait perdre 5% de la jauge de batterie.
 * Zompile casqué : Zompile qui ne peut être tué en lui sautant dessus.
+* Zompile suicidaire : Zompile qui fonce sur le joueur et explose au premier obstacle rencontré (joueur inclut), fait perdre 20% de la jauge d'énergie si touche le joueur, demande d'être réactif.
 
 ### Les Pilleurs
 **@TODO Ennemis rencontrés dans la ville et à l'extérieur. Lore à écrire**
 * Pilleur : ennemi qui attaque à distance ou au corps à corps. Même comportement que le Zompile.
 * Pilleur en armure : équivalent du Zompile casqué
+
+Suggestion : Le pilleur draine progressivement l'énergie de la combinaison du joueur dans un certain périmètre ? Un genre de vampire nucléaire.. Demande au joueur d'aller le buter rapidement et de prendre des risques.
 
 ### Les pièges
 * Trou : Zone de danger qui tue instantanément. Le personnage tombe dedans et meurt.
@@ -51,23 +55,33 @@ RZ3 se situe dans un univers post-apocalyptique. Suite à une catastrophe, le mo
 * Le personnage est dans une combinaison alimentée par une batterie.
 * Sa batterie diminue lentement au cours du temps.
 * Chaque fois qu'il subit des dégâts la batterie diminue.
-* Certains mouvements du personnage consomme de la batterie.
+* Certaines capacités d'ennemi font perdre de la batterie.
+* Certains mouvements / capacités du personnage consomme de la batterie.
 * Battre un ennemi redonne de la batterie.
+* Des recharges peuvent être trouvées et redonnent de la batterie.
 * Si la batterie tombe à plat, le joueur meurt.
 
 ## Contrôles du personnage principal
-### Déplacements
+### Actions standard
 Comme tout plateformer qui se respecte notre personnage est capable de se déplacer horizontalement et de sauter, afin d'atteindre les différentes zones du niveau.
 * Déplacement horizontal : 20 pixels / s, pas d'accélération (0 ou max speed)
 * Saut : 40 pixels de haut, contrôle aérien, saut en cloche ?
-* Double saut : 40 pixels de haut, contrôle aérien, saut en cloche, consomme de la batterie
-* Bottes magnétiques : possibilité de coller au mur (pas au plafond) et de déplacer dessus / de sauter, consomme de la batterie
+
+### Capacités de la combinaison
+La combinaison possède une réserve d'énergie nucléaire qui permet au joueur d'activer différentes capacités au prix d'une réduction de la jauge d'énergie.
+* Double saut : 40 pixels de haut, contrôle aérien, saut en cloche. S'active automatiquement lorsque le joueur appuie une seconde fois sur le bouton saut avant d'avoir réceptionné le premier saut.
+* Jetpack / Projection / Dash : Projette le personnage dans une direction guidée par le joueur, de façon continue tant que le joueur laisse le bouton saut appuyé une seconde fois après avoir effectué le saut. Coûte vite beaucoup d'énergie donc s'utilise avec parcimonie.
+* Beam : Tirer un rayon d'énergie nucléaire vers un ennemi dans une direction choisie. Utile contre certains ennemis qu'on ne peut pas tuer avec le saut par exemple.
+* Wave : Emettre une onde d'énergie nucléaire pour détruire tous les ennemis visible de l'écran. Consomme une grande quantité d'énergie mais pour en regagner potentiellement beaucoup. Prend un peu de temps à canaliser.
+* Bottes magnétiques : possibilité de coller au mur (pas au plafond) et de déplacer dessus / de sauter.
 
 ### Attaques
 * Attaque par saut : si le personnage saute sur certains ennemis il peut les tuer ainsi.
 * Attaque par l'environnement : le personnage peut utiliser certains éléments du niveau contre ses ennemis.
+* Attaque par capacité : Le personnage peut utiliser certaines capacités pour détruire les ennemis (beam, wave)
 
 ## Les niveaux
+
 ### Catégories d'élément de niveau
 Chaque niveau est un ensemble de pièces ayant des propriétés différentes
 * Sol : élément de base permettant de soutenir le personnage pour ne pas qu'il tombe. Le joueur ne peut pas se retrouver en dessous de cet élément.
@@ -85,3 +99,5 @@ Chaque niveau est un ensemble de pièces ayant des propriétés différentes
 * Fin : marqueur de fin de niveau
 
 # Interactions avec la console
+
+
