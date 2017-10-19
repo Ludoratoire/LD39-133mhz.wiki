@@ -80,6 +80,9 @@ La combinaison possède une réserve d'énergie nucléaire qui permet au joueur 
 * Attaque par l'environnement : le personnage peut utiliser certains éléments du niveau contre ses ennemis.
 * Attaque par capacité : Le personnage peut utiliser certaines capacités pour détruire les ennemis (beam, wave)
 
+## La pause
+Afin de permettre un équilibre entre un rythme de jeu dynamique et un retour a la console (theorycraft) fréquent, le jeu se met en pause automatiquement lorsque le joueur accède à la console. 
+
 ## Les niveaux
 
 ### Catégories d'élément de niveau
@@ -99,5 +102,25 @@ Chaque niveau est un ensemble de pièces ayant des propriétés différentes
 * Fin : marqueur de fin de niveau
 
 # Interactions avec la console
+A tout moment, le joueur peut décider d'accéder à la console du LudOS pour modifier les paramètres de jeu dynamiquement contre de la puissance processeur disponible. (Mhz)
 
+## Liste des commandes
+### ANTIGRAVITY
+Augmenter l'antigravité permet de faire des plus grands sauts / dashs et de franchir certains obstacles.
+Une antigravité de 0 revient à avoir une gravité normale.
+Une antigravité de 100 revient à diviser par (4) la force de gravité.
+ * Echelle : 0 - 100
+ * Défaut : 0
+ * Unité : antinewton
+ * Coût/unité : 1Mhz.
+
+### ANTISCROLLING
+Augmenter l'antiscrolling permet de réduire la vitesse de défilement de l'écran de jeu et de prendre plus le temps pour certains obstacles.
+Un antiscrolling de 0 revient à aucun scrolling horizontal.
+Un antiscrolling de 5 revient à un scrolling horizontal d'une vitesse de 5*(2)px / seconde
+* Echelle : 0 - 5
+* défaut : 5
+* unité : pixel
+* coût/unité : 10Mhz
+ 
 
