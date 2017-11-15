@@ -4,9 +4,9 @@ Cette page regroupe toutes les stories relatives au module de création de nivea
 
 ## Stories :
 * Elements de niveau
-  * Sol
-  * Mur
-  * Porte
+  * [[Sol|Sol]]
+  * [[Mur|Mur]]
+  * [[Porte|Porte]]
   * Plateforme
   * Plateforme mobile
   * Plateforme rétractable
