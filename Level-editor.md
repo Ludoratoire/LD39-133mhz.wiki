@@ -4,19 +4,19 @@ Cette page regroupe toutes les stories relatives au module de création de nivea
 
 ## Stories :
 * Elements de niveau
-* * Sol
-** Mur
-** Porte
-** Plateforme
-** Plateforme mobile
-** Plateforme rétractable
-** Plateforme friable
-** Flaque radioactive
-** Laser horizontal
-** Laser vertical
-** Tuyau percé
+ * Sol
+ * Mur
+ * Porte
+ * Plateforme
+ * Plateforme mobile
+ * Plateforme rétractable
+ * Plateforme friable
+ * Flaque radioactive
+ * Laser horizontal
+ * Laser vertical
+ * Tuyau percé
 * Ennemies
-** @TODO
+ * @TODO
 
 ## Equipe :
 * Game / level designer : Joris
