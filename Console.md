@@ -4,7 +4,7 @@ Cette page regroupe les informations sur la console permettant d'entrer des comm
 
 ### User Stories
 * Structure de la console :
-   * [Imput de texte](https://github.com/Ludoratoire/LD39-133mhz/wiki/Input-de-texte)
+   * [Input de texte](https://github.com/Ludoratoire/LD39-133mhz/wiki/Input-de-texte)
    * Auto complétion
    * Alias
 * Commandes :
@@ -36,6 +36,8 @@ Cette page regroupe les informations sur la console permettant d'entrer des comm
   * PARALLAX
   * TELEPORT X:Y
   * SKIN X Y
+  * AIRCONTROL
+  * DAMAGEWHENFALLING
 
 ### Equipe
 * Game Designer : Antoine
